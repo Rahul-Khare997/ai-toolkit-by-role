@@ -3620,5 +3620,39 @@
     "last_verified": "2026-07",
     "repo": "dbt-labs/dbt-core",
     "built_in": false
+  },
+  {
+    "id": "zipline",
+    "name": "Zipline (GitHub Actions runners)",
+    "type": "connector",
+    "surface": "both",
+    "tools": [
+      "claude-desktop",
+      "claude-code",
+      "cursor",
+      "codex"
+    ],
+    "roles": [
+      "software-developer"
+    ],
+    "what": "Lets your AI read the logs and costs of the automatic builds and tests (GitHub Actions) you run on Zipline, and run them again.",
+    "why": "Ask 'why did my build fail?' and the AI reads the log for you instead of you scrolling through it.",
+    "install": {
+      "claude-desktop": "Under Settings, Connectors, add https://zipline.fast/mcp as a custom connector and sign in with GitHub. For read-only access, turn the other permissions off in the Zipline app under Agents.",
+      "claude-code": "Run: claude mcp add --transport http zipline https://zipline.fast/mcp, then /mcp to sign in with GitHub. For read-only access, turn the other permissions off in the Zipline app under Agents.",
+      "cursor": "Add https://zipline.fast/mcp as a remote MCP server and sign in with GitHub. For read-only access, turn the other permissions off in the Zipline app under Agents.",
+      "codex": "Run: codex mcp add zipline --url https://zipline.fast/mcp and sign in with GitHub. For read-only access, turn the other permissions off in the Zipline app under Agents."
+    },
+    "docs": "https://zipline.fast/docs/mcp",
+    "official": true,
+    "difficulty": "intermediate",
+    "cost": "freemium",
+    "tags": [
+      "ci",
+      "builds",
+      "logs"
+    ],
+    "last_verified": "2026-12",
+    "built_in": false
   }
 ]
